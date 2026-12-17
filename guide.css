@@ -23,6 +23,8 @@ h3,caption{font:560 1.9rem/1.13 Newsreader,serif;letter-spacing:-.02em;margin:30
 main p,main li{max-width:68ch;text-wrap:pretty}
 main p+p,main details{margin-top:16px}
 main details+details{margin-top:0}
+#mac-help{scroll-margin-top:68px;margin-bottom:16px}
+#mac-help p{margin-top:0}
 main summary{font-size:1.16rem;padding:17px 0}
 main details p{padding:0 0 18px}
 main a:not(.shot){color:var(--blue);text-decoration:underline;text-underline-offset:4px}

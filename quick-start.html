@@ -80,11 +80,15 @@
       <h2>Install <em>Parley.</em></h2>
       <h3>Mac</h3>
       <p>On an Apple silicon Mac with macOS 15 or later, open <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg">ParleyMac.dmg</a>. Drag Parley into Applications, eject the disk image and open the app from Applications. If you prefer the <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.zip">Mac ZIP</a>, extract it first.</p>
-      <p>For double copy and insertion, allow Parley under <b>System Settings → Privacy &amp; Security → Accessibility</b>. Region capture may also prompt for screen recording access. You can type and copy results in Parley without these permissions.</p>
-      <details>
-        <summary>What if macOS blocks the app?</summary>
-        <p>Parley uses a local signature and has no Apple notarization. Verify that you downloaded a trusted copy from the official releases. In <b>System Settings → Privacy &amp; Security</b>, look for Parley under Security and choose <b>Open Anyway</b> if offered. Leave system protections enabled.</p>
+      <details id="mac-help">
+        <summary>What if I see “Parley.app” Not Opened?</summary>
+        <p>Parley uses a local signature and Apple hasn’t notarized it. If macOS says Apple could not verify the app, click <b>Done</b>. Only continue if you trust your copy from the <a href="https://github.com/valerie-4659/parley-app/releases">official GitHub releases</a>.</p>
+        <p>Go to <b>System Settings → Privacy &amp; Security</b> and scroll to <b>Security</b>. Look for a message about Parley. Click <b>Open</b> if shown, then <b>Open Anyway</b> and confirm when prompted.</p>
+        <p><b>No message about Parley?</b> The option is available for about an hour after a blocked launch. Try opening Parley again from Applications, then check Security again.</p>
+        <p><b>“This setting has been configured by a profile”?</b> Leave <b>Allow applications from</b> unchanged. The exception for Parley is separate. If it’s still missing on a managed Mac, ask your administrator to review Parley.</p>
+        <p>If macOS reports malware or a damaged app, stop and check <a href="https://support.apple.com/en-us/102445">Apple’s guide to Mac security alerts</a>.</p>
       </details>
+      <p>For double copy and insertion, allow Parley under <b>System Settings → Privacy &amp; Security → Accessibility</b>. Region capture may also prompt for screen recording access. You can type and copy results in Parley without these permissions.</p>
       <h3>Windows</h3>
       <p>On Windows 10 (1803+) or Windows 11, run <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleySetup.exe">ParleySetup.exe</a> for your account, then open Parley from the Start menu. For a portable copy, extract the <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyWindows.zip">Windows ZIP</a> to a writable folder and run <b>Parley.exe</b>.</p>
       <p>If Windows warns about the publisher, verify the source before continuing. Keep Windows security features enabled. You can find SHA-256 checksums for both platforms on <a href="https://github.com/valerie-4659/parley-app/releases">GitHub Releases</a>.</p>

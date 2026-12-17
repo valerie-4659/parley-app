@@ -5,6 +5,12 @@ const toggle = contents.querySelector('button');
 const chapters = [...contents.querySelectorAll('a')];
 const sections = chapters.map(link => document.querySelector(link.hash));
 const compact = matchMedia('(max-width:940px)');
+function revealLinkedDetails() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target instanceof HTMLDetailsElement) target.open = true;
+}
+window.addEventListener('hashchange', revealLinkedDetails);
+revealLinkedDetails();
 function closeContents() {
   toggle.hidden = !compact.matches;
   toggle.setAttribute('aria-expanded', 'false');
