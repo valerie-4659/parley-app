@@ -136,7 +136,27 @@ one('.letter a').onclick = () => {
   showStep(1);
   one('[data-step="1"]').focus({preventScroll:true});
 };
-for (const panel of [dialog, letter]) {
+const film = one('.film');
+const watch = one('.learn');
+const video = film.querySelector('video');
+if (film.showModal) {
+  watch.setAttribute('aria-haspopup', 'dialog');
+  watch.onclick = event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    film.showModal();
+    if (!video.src || video.error) video.src = watch.href;
+    film.querySelector('p').hidden = true;
+    // Keep the native controls available if the browser requires another tap.
+    video.play().catch(() => {});
+  };
+  video.onerror = () => { film.querySelector('p').hidden = false; };
+  film.onclose = () => {
+    video.pause();
+    video.currentTime = 0;
+  };
+}
+for (const panel of [dialog, letter, film]) {
   panel.onclick = event => {
     if (event.target !== panel) return;
     const frame = panel.getBoundingClientRect();

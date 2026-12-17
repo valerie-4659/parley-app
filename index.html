@@ -74,9 +74,12 @@
         <p>Read messages in your language. Reply in theirs. Parley translates both ways, right in your chat.</p>
         <div class="hero-actions">
           <a class="primary" href="#demo"><svg class="icon" aria-hidden="true"><use href="#plane"/></svg><span>Try the demo</span></a>
-          <a class="learn" href="#download"><span>Get Parley</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="learn" href="assets/video/coffee-at-three.mp4" aria-label="Watch the film, Coffee at Three, 20 seconds">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M9 7.5v9l7.5-4.5Z"/></svg>
+            Watch the film <span>0:20</span>
+          </a>
         </div>
-        <div class="platforms"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg><svg class="icon" aria-hidden="true"><use href="#win"/></svg><span>Free for Mac and Windows</span></div>
+        <a class="platforms" href="#download"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg><svg class="icon" aria-hidden="true"><use href="#win"/></svg><span>Download free for Mac and Windows</span></a>
       </div>
     </div>
     <div class="delivery">
@@ -217,6 +220,13 @@
   <a class="maker" href="https://github.com/valerie-4659"><img src="assets/images/valerie.webp" alt="" width="42" height="42">Made by Valerie</a>
   <div><a href="https://valerie-4659.github.io/kelda/">Kelda</a><a href="https://valerie-4659.github.io/octarine/">Octarine</a><a href="#top" class="up" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
 </footer>
+<dialog class="film" aria-label="Coffee at Three">
+  <form method="dialog"><button type="submit" aria-label="Close film"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
+  <video controls playsinline preload="none" aria-label="Coffee at Three, a Parley conversation in English and Italian">
+    <track kind="captions" label="English" srclang="en" src="assets/video/coffee-at-three.en.vtt">
+  </video>
+  <p hidden>Playback unavailable. <a href="assets/video/coffee-at-three.mp4">Open the film directly</a></p>
+</dialog>
 <dialog class="zoom" aria-label="Parley">
   <form method="dialog"><button type="submit" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
   <img src="assets/images/reply.webp" alt="" loading="lazy">
