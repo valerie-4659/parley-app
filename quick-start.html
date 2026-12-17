@@ -3,59 +3,210 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Getting started with Parley on Mac and Windows</title>
+  <title>Parley user guide · Mac and Windows keyboard shortcuts</title>
+  <meta name="description" content="Follow a sample chat in screenshots, set up your model and translate a draft in place. Find keyboard shortcuts and text commands for Parley on Mac and Windows.">
   <link rel="canonical" href="https://valerie-4659.github.io/parley-app/quick-start.html">
   <link rel="icon" href="assets/images/parley.svg">
   <link rel="stylesheet" href="style.css">
-  <style>
-    body{border-top:9px solid transparent;border-image:var(--stripes) 9}
-    article{margin:42px auto 80px;width:min(88%,740px);line-height:1.55;font-size:1.1rem}
-    article a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
-    article h1{margin:54px 0 22px;font-size:clamp(3.3rem,8vw,5.4rem)}
-    article h2{margin:44px 0 16px;font-size:2.2rem}
-    article p,li{margin-block:10px}
-    article ol{padding-left:1.2em}
-    table{width:100%;text-align:left;border-collapse:collapse;font-size:clamp(.91rem,2.5vw,1.04rem)}
-    th,td{border-bottom:1px solid var(--edge);padding:10px 6px 10px 0}
-    td:nth-child(2),td:nth-child(3){white-space:normal}
-    @media(max-width:410px){table{table-layout:fixed}td{overflow-wrap:anywhere}}
-  </style>
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
 </head>
-<body>
-<article>
-  <a href="index.html">← Parley</a>
-  <h1>Your first <em>reply.</em></h1>
-  <p>Start with a coffee invitation in Italian. You can read it and write back without connecting a model or spending anything.</p>
-  <h2 id="install">Install Parley</h2>
-  <p><strong>Mac</strong> · On an Apple silicon Mac running macOS 15 or later, open <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg">ParleyMac.dmg</a>, drag Parley onto Applications, eject the disk image and open Parley from Applications. If you prefer the <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.zip">Mac ZIP</a>, extract it first. The app uses a local signature and has no Apple notarization. If macOS blocks it, first verify where your copy came from. Only for a trusted copy, go to System Settings → Privacy &amp; Security, look for Parley under Security and choose Open Anyway if offered. Leave system protections enabled.</p>
-  <p><strong>Windows</strong> · On Windows 10 (1803+) or 11, run <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleySetup.exe">ParleySetup.exe</a> to install for your account and open Parley from the Start menu. For a portable copy, extract <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyWindows.zip">ParleyWindows.zip</a> to a writable folder and run Parley.exe. If Windows warns about the publisher, verify the source before continuing. Keep Windows security features enabled.</p>
-  <p>Find the release notes and SHA-256 checksums on <a href="https://github.com/valerie-4659/parley-app/releases">GitHub</a>.</p>
-  <h2>Try it offline</h2>
-  <ol>
-    <li>In Settings, choose your native language and select <strong>Try without a key</strong>.</li>
-    <li>Read the invitation. Choose <strong>Reply</strong> to see a sample answer in your language.</li>
-    <li>Choose <strong>Translate</strong> to see the reply in Italian. If you chose Italian as your native language, the invitation and reply use English instead.</li>
-  </ol>
-  <h2>Translate your own text</h2>
-  <p>In Settings, choose a provider. Add its API key or connect a running local model in Ollama or LM Studio. Select a chat model, test it and save. A cloud test sends a sample to the provider and may cost money.</p>
-  <p>Type “See you tomorrow!” in Parley, choose Italian in the language menu and press <strong>Translate</strong>. You can also put <code>:it:</code> anywhere in your draft. Use <code>:auto:</code> to return to automatic language selection.</p>
-  <p>Cloud providers receive the text and any context you enable. To estimate spending, enter input and output prices per million tokens in the model settings. Session estimates depend on recorded responses and the rates you enter. Check your provider for actual charges.</p>
-  <h2>Check for updates</h2>
-  <p>Click the version in the sidebar and choose <strong>Check now</strong>. Parley checks automatically every two hours unless you turn that off. Downloads start only when you choose them. On Windows you can restart after downloading or install when you quit. On Mac, quit Parley and replace the app in Applications with the new copy from the release page.</p>
-  <h2>Work in another app</h2>
-  <p>On Mac, allow Parley under System Settings → Privacy &amp; Security → Accessibility for double copy and insertion. For region capture, grant screen recording access if prompted. You can still type and copy results inside Parley.</p>
-  <table>
-    <thead><tr><th>Action</th><th>Mac</th><th>Windows</th></tr></thead>
-    <tbody>
-      <tr><td>Read a selected message</td><td>Hold ⌘, tap C twice</td><td>Hold Ctrl, tap C twice</td></tr>
-      <tr><td>Edit a selected draft</td><td>⌥⌘R</td><td>Ctrl+Alt+R</td></tr>
-      <tr><td>Translate in place</td><td>⌥⌘T</td><td>Ctrl+Alt+T</td></tr>
-      <tr><td>Insert a finished reply</td><td>⌥⌘V</td><td>Ctrl+Alt+V</td></tr>
-      <tr><td>Capture a region</td><td>⌥⌘S</td><td>Ctrl+Alt+S</td></tr>
-    </tbody>
-  </table>
-  <p>Try a disposable draft in TextEdit or Notepad first. Double copy in an editable field can translate the selected draft directly. Parley never presses Send.</p>
-  <p><strong>Nothing happened?</strong> Check Settings → Shortcuts for conflicts, paused shortcuts and app exclusions. In a remote session, keep shortcuts paused on the host. If a field refuses insertion, copy the result and paste with ⌘V or Ctrl+V.</p>
-</article>
+<body id="top">
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6m18 0V3h-6M3 15v6h6m6 0h6v-6"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap masthead">
+  <a class="brand" href="index.html" aria-label="Parley home"><svg class="wordmark" viewBox="0 0 44 42" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 41V15A14 14 0 0 1 18 1h7a16 16 0 0 1 0 32H14ZM14 23h11a6 6 0 0 0 0-12h-6a5 5 0 0 0-5 5Z"/><path fill="#e3441c" d="M4 41V23h10v10Z"/></svg>Parley</a>
+  <span>User guide</span>
+  <a class="jump" href="#shortcuts">Keyboard shortcuts</a>
+  <a class="get" href="index.html#download">Download <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</header>
+
+<div class="wrap manual">
+  <nav class="contents" aria-label="Guide contents">
+    <button hidden type="button" aria-controls="chapters" aria-expanded="false">In this guide <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <div id="chapters">
+      <a href="#first-reply">Your first reply</a>
+      <a href="#install">Installation</a>
+      <a href="#model">Your own text</a>
+      <a href="#shortcuts">Keyboard shortcuts</a>
+      <a href="#commands">Text commands</a>
+      <a href="#writing">Writing assistant</a>
+      <a href="#large">Large view</a>
+      <a href="#help">Troubleshooting</a>
+      <a href="#updates">Updates</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="first-reply">
+      <h1>Your first <em>reply.</em></h1>
+      <p class="lead">Try a coffee invitation in Italian. The sample chat works offline, even without an API key. New here? <a href="#install">Install Parley first.</a></p>
+      <div class="walkthrough">
+        <ol>
+          <li>
+            <strong>Open the example</strong>
+            <p>In <b>Settings</b>, choose English under <b>My native language</b>. Select <b>Try without a key</b>.</p>
+          </li>
+          <li>
+            <strong>Read the invitation</strong>
+            <p>Giulia suggests coffee tomorrow around three. Find the English translation below her message and choose <b>Reply</b>.</p>
+          </li>
+          <li>
+            <strong>Translate your reply</strong>
+            <p>Parley fills in a sample answer. Choose <b>Translate</b> and compare it with the Italian below. You decide when to send.</p>
+          </li>
+        </ol>
+        <div class="shots" aria-live="polite">
+          <figure>
+            <a class="shot" href="assets/images/windows-setup.png"><img src="assets/images/windows-setup.png" alt="Windows Settings with English selected and Try without a key under Get started" width="440" height="490"></a>
+            <figcaption>Settings on Windows</figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="assets/images/windows-read.png"><img src="assets/images/windows-read.png" alt="Giulia’s message on Windows with the English translation and Reply at the bottom right" width="440" height="490"></a>
+            <figcaption>Reading on Windows</figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="assets/images/reply.webp"><img src="assets/images/reply.webp" alt="Parley on Mac showing an English draft and the Italian reply, Sì, le tre vanno bene. A domani!" width="880" height="980"></a>
+            <figcaption>Replying on Mac</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <h2>Install <em>Parley.</em></h2>
+      <h3>Mac</h3>
+      <p>On an Apple silicon Mac with macOS 15 or later, open <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg">ParleyMac.dmg</a>. Drag Parley into Applications, eject the disk image and open the app from Applications. If you prefer the <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.zip">Mac ZIP</a>, extract it first.</p>
+      <p>For double copy and insertion, allow Parley under <b>System Settings → Privacy &amp; Security → Accessibility</b>. Region capture may also prompt for screen recording access. You can type and copy results in Parley without these permissions.</p>
+      <details>
+        <summary>What if macOS blocks the app?</summary>
+        <p>Parley uses a local signature and has no Apple notarization. Verify that you downloaded a trusted copy from the official releases. In <b>System Settings → Privacy &amp; Security</b>, look for Parley under Security and choose <b>Open Anyway</b> if offered. Leave system protections enabled.</p>
+      </details>
+      <h3>Windows</h3>
+      <p>On Windows 10 (1803+) or Windows 11, run <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleySetup.exe">ParleySetup.exe</a> for your account, then open Parley from the Start menu. For a portable copy, extract the <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyWindows.zip">Windows ZIP</a> to a writable folder and run <b>Parley.exe</b>.</p>
+      <p>If Windows warns about the publisher, verify the source before continuing. Keep Windows security features enabled. You can find SHA-256 checksums for both platforms on <a href="https://github.com/valerie-4659/parley-app/releases">GitHub Releases</a>.</p>
+    </section>
+
+    <section id="model">
+      <h2>Translate your <em>own text.</em></h2>
+      <ol>
+        <li>Open <b>Settings</b> and choose a provider. Enter its API key, or connect to a model running locally in Ollama or LM Studio.</li>
+        <li>Choose a chat model, test the connection and save it. A cloud test sends a sample to the provider and may incur a charge.</li>
+        <li>Return to the chat view. Type “See you tomorrow!” in the message field, choose <b>Italian</b> above the translation and click <b>Translate</b>. You can start here without an incoming message.</li>
+      </ol>
+      <p>The language stays selected while you edit. A new capture or a <a href="#commands">language command</a> can change it. Use the circular arrow to translate again.</p>
+      <details>
+        <summary>Where does my text go, and what does it cost?</summary>
+        <p>Parley is free. Your cloud provider receives the text and any context you enable, and may charge for requests. For session estimates, enter input and output prices per million tokens in the model settings. Check your provider for actual charges. With a local model, translation can stay on your computer.</p>
+      </details>
+    </section>
+
+    <section id="shortcuts">
+      <h2>Keyboard <em>shortcuts.</em></h2>
+      <p>Keep Parley running. For double copy, hold <kbd>⌘</kbd> on Mac or <kbd>Ctrl</kbd> on Windows and tap <kbd>C</kbd> twice quickly. On Mac, ⌘ means Command, ⌥ means Option and ⇧ means Shift.</p>
+      <p><b>Where you select matters.</b> Select a received message to read it in a bubble. If you select your own draft in an editable field, double copy can replace it with the translation. Use the edit shortcut to review it first.</p>
+      <table>
+        <caption>In another app</caption>
+        <thead><tr><th scope="col">Action</th><th scope="col">Mac</th><th scope="col">Windows</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Translate a selection</th><td><kbd>⌘</kbd> <kbd>C</kbd> twice</td><td><kbd>Ctrl</kbd> <kbd>C</kbd> twice</td></tr>
+          <tr><th scope="row">Open a draft for editing</th><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd></td><td><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>R</kbd></td></tr>
+          <tr><th scope="row">Translate a draft in place</th><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd></td><td><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>T</kbd></td></tr>
+          <tr><th scope="row">Insert a finished reply here</th><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd></td><td><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>V</kbd></td></tr>
+          <tr><th scope="row">Capture a screen region</th><td><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>S</kbd></td><td><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>S</kbd></td></tr>
+          <tr><th scope="row">Use the optional browser extension</th><td><kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>P</kbd></td><td><kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>P</kbd></td></tr>
+        </tbody>
+      </table>
+      <p>For <b>Insert here</b>, click an empty field or select the passage to replace. Check the result before pasting again. Parley never presses Send.</p>
+      <table>
+        <caption>Inside Parley</caption>
+        <thead><tr><th scope="col">Action</th><th scope="col">Mac</th><th scope="col">Windows</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Translate in chat or insert a linked reply</th><td><kbd>⌘</kbd> <kbd>Return</kbd></td><td><kbd>Ctrl</kbd> <kbd>Enter</kbd></td></tr>
+          <tr><th scope="row">Switch between mini and large view</th><td><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd></td><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>B</kbd></td></tr>
+          <tr><th scope="row">Increase text size</th><td><kbd>⌘</kbd> <kbd>+</kbd></td><td><kbd>Ctrl</kbd> <kbd>+</kbd></td></tr>
+          <tr><th scope="row">Decrease text size</th><td><kbd>⌘</kbd> <kbd>−</kbd></td><td><kbd>Ctrl</kbd> <kbd>−</kbd></td></tr>
+          <tr><th scope="row">Reset text size</th><td><kbd>⌘</kbd> <kbd>0</kbd></td><td><kbd>Ctrl</kbd> <kbd>0</kbd></td></tr>
+          <tr><th scope="row">Go back or hide the chat window</th><td><kbd>Esc</kbd></td><td><kbd>Esc</kbd></td></tr>
+        </tbody>
+      </table>
+      <p>These are the defaults. Open <b>Settings → Shortcuts</b> to change the translation and capture keys or check for conflicts.</p>
+    </section>
+
+    <section id="commands">
+      <h2>Text <em>commands.</em></h2>
+      <p>Type a command anywhere in your draft. Include it in the selection if you translate just one passage. Parley removes the command before sending the text to your model.</p>
+      <div class="example">
+        <p>See you <code>:casual:</code> tomorrow! <code>:it:</code></p>
+        <p lang="it">Ci vediamo domani!</p>
+      </div>
+      <p>Here, <code>:casual:</code> sets the tone and <code>:it:</code> selects Italian. A style on its own keeps the original language. If you use several commands, the last language and the last style win.</p>
+      <p>Try it in TextEdit or Notepad. Type the first line above, select it all and press <span class="keys"><kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd></span> on Mac or <span class="keys"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>T</kbd></span> on Windows. The Italian translation should replace the selection.</p>
+      <dl>
+        <dt><code>:it:</code> <code>:en:</code> <code>:fr:</code> <code>:es:</code> <code>:de:</code></dt><dd>Translate to Italian, English, French, Spanish or German.</dd>
+        <dt><code>:auto:</code></dt><dd>Return to automatic language selection.</dd>
+        <dt><code>:fix:</code></dt><dd>Correct spelling and grammar.</dd>
+        <dt><code>:short:</code></dt><dd>Shorten the draft.</dd>
+        <dt><code>:formal:</code> <code>:casual:</code> <code>:flirt:</code></dt><dd>Use a formal, relaxed or playful tone.</dd>
+      </dl>
+      <p>Commands in received messages, screenshots, web links and text between backticks stay literal.</p>
+    </section>
+
+    <section id="writing">
+      <h2>Writing <em>assistant.</em></h2>
+      <p>Choose the sparkles in the sidebar. Paste your draft into <b>Your text</b>, choose <b>Shorten</b> and click <b>Revise</b>. Edit the result before you translate it. Choose three versions if you want to compare different tones.</p>
+      <figure>
+        <a class="shot" href="assets/images/writer.webp"><img loading="lazy" width="2240" height="1520" src="assets/images/writer.webp" alt="The writing assistant shortening an English email side by side on Mac"></a>
+        <figcaption>Writing assistant on Mac</figcaption>
+      </figure>
+      <p>For a conversation, open <b>Chat tools</b>. Start from an incoming message to get three reply ideas, or translate your finished reply back into your language to check its meaning.</p>
+      <p>To format a draft, open <b>Markdown</b> on Mac or the <b>•••</b> menu on Windows. Convert simple lists and headings to Markdown, or choose <b>To plain text</b> to remove formatting and keep link addresses. Both conversions run locally.</p>
+    </section>
+
+    <section id="large">
+      <h2>Make room for <em>longer text.</em></h2>
+      <p>Click the diagonal arrows at the top of Parley. The original and translation sit side by side. Turn on <b>Sync scrolling</b> to follow both texts together, or use the pin to keep the window on top.</p>
+      <figure>
+        <a class="shot" href="assets/images/big-read.webp"><img loading="lazy" width="2240" height="1520" src="assets/images/big-read.webp" alt="A long Italian letter on the left with its English translation on the right in large view on Mac"></a>
+        <figcaption>Large view on Mac</figcaption>
+      </figure>
+      <p>Press <span class="keys"><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd></span> on Mac or <span class="keys"><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>B</kbd></span> on Windows to return to mini view. Your text stays in place.</p>
+    </section>
+
+    <section id="help">
+      <h2><em>Troubleshooting.</em></h2>
+      <details>
+        <summary>Why didn’t double copy work?</summary>
+        <p>Make sure Parley is running and shortcuts are active. Check <b>Settings → Shortcuts</b> for conflicts. On Mac, check <b>Accessibility</b> in System Settings. Try selecting a line in TextEdit or Notepad and use the edit shortcut to test access without replacing the line.</p>
+      </details>
+      <details>
+        <summary>Why did Parley copy instead of insert?</summary>
+        <p>Some editors don’t expose a reliable text selection. Changing the field or switching apps can also stop insertion. Check the field first. If the original is still there, select it and paste the copied translation with <span class="keys"><kbd>⌘</kbd> <kbd>V</kbd></span> or <span class="keys"><kbd>Ctrl</kbd> <kbd>V</kbd></span>. If needed, choose <b>Copy</b> in Parley first.</p>
+      </details>
+      <details>
+        <summary>How do I use Parley on a remote desktop?</summary>
+        <p>Keep shortcuts paused on the host so the remote computer gets the keystrokes. On Mac, Parley pauses automatically for recognized remote clients by default. If your client is missing, add it to <b>Excluded apps</b> and save.</p>
+      </details>
+    </section>
+    <section id="updates">
+      <h2>Check for <em>updates.</em></h2>
+      <p>Click the version in the sidebar and choose <b>Check now</b>. Parley checks every two hours unless you turn this off. Downloads start only when you choose them.</p>
+      <p>On Windows, restart after downloading or install when you quit. On Mac, quit Parley and replace the app in Applications with the new copy from the <a href="https://github.com/valerie-4659/parley-app/releases">release page</a>.</p>
+    </section>
+  </main>
+</div>
+<footer class="wrap">
+  <a href="index.html">Parley home</a>
+  <a href="https://github.com/valerie-4659/parley-app/issues">Report a problem</a>
+  <a href="#top" class="up" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
+<dialog class="zoom" aria-label="App screenshot">
+  <form method="dialog"><button type="submit" aria-label="Close screenshot"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20"/></svg></button></form>
+  <img alt="">
+  <a target="_blank" rel="noopener">Open full-size image in a new tab</a>
+</dialog>
 </body>
 </html>

@@ -306,3 +306,5 @@ footer div{gap:28px}
   :root{scroll-behavior:auto}
   *,*::after,*::before,dialog[open]::backdrop{animation:none!important;transition:none!important}
 }
+.tour-guide{display:inline-flex;align-items:center;gap:9px;color:#ffbd87;font-weight:600;padding:10px 0;margin-top:6px}
+.tour-guide:hover{color:var(--paper);text-decoration:underline;text-underline-offset:4px}
