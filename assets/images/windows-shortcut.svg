@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" width="960" height="615" font-family="Segoe UI, Arial, sans-serif">
+  <title>Translate a selection on Windows</title>
+  <rect width="640" height="410" rx="18" fill="#101e32"/>
+  <g fill="#c5d2e3" font-size="20">
+    <text x="38" y="54">Your draft</text>
+    <text x="38" y="288">Italian translation</text>
+  </g>
+  <g fill="#1c3048" stroke="#465d76">
+    <rect x="36" y="70" width="568" height="74" rx="14"/>
+    <rect x="36" y="304" width="568" height="74" rx="14"/>
+  </g>
+  <rect x="55" y="88" width="317" height="38" rx="3" fill="#345f90"/>
+  <g font-size="25" fill="#fff9f3">
+    <text x="60" y="115">Sure, three works for me!</text>
+    <text x="60" y="349" lang="it">Certo, le tre mi vanno bene!</text>
+  </g>
+  <path d="M385 326v30" stroke="#ffbf92" stroke-width="2"/>
+  <g fill="#253c56" stroke="#556f8d">
+    <rect x="167" y="180" width="83" height="56" rx="10"/>
+    <rect x="287" y="180" width="78" height="56" rx="10"/>
+    <rect x="402" y="180" width="66" height="56" rx="10"/>
+  </g>
+  <g fill="#ffcca9" font-size="24" text-anchor="middle" font-weight="600">
+    <text x="208" y="216">Ctrl</text>
+    <text x="269" y="216">+</text>
+    <text x="326" y="216">Alt</text>
+    <text x="384" y="216">+</text>
+    <text x="435" y="216">T</text>
+  </g>
+  <path d="M506 192v31m-11-11 11 11 11-11" stroke="#ffcca9" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</svg>

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0cf">
+  <title>Parley · Translate and reply in your own voice</title>
+  <meta name="description" content="Read messages in your language and reply in theirs. Parley is a free translation and writing app for Mac and Windows. Try the interactive example.">
+  <link rel="canonical" href="https://valerie-4659.github.io/parley-app/">
+  <meta property="og:url" content="https://valerie-4659.github.io/parley-app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Parley · Different language. Still you.">
+  <meta property="og:description" content="A free desktop translator and writing assistant for Mac and Windows.">
+  <meta property="og:image" content="https://valerie-4659.github.io/parley-app/assets/images/parley-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Parley showing an English reply translated into Italian on Mac.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/parley.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/images/airmail.webp" as="image">
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.7c0-1.3 1.4-2 2.5-1.3l12 7.3c1 .6 1 2 0 2.6l-12 7.3C7.4 21.3 6 20.6 6 19.3Z"/></symbol>
+  <symbol id="apple" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M17.1 1c.1 1.4-.45 2.8-1.3 3.75-.9 1.07-2.3 1.9-3.64 1.77-.18-1.37.51-2.83 1.32-3.72C14.4 1.77 15.95 1.06 17.1 1ZM21.5 17.03c-.5 1.15-.8 1.68-1.43 2.67-.97 1.48-2.34 3.32-4.06 3.33-1.5.01-1.9-.98-3.94-.97-2.02.01-2.46.99-3.95.97-1.72-.01-3.02-1.68-4-3.16C1.36 15.64 1.08 10.7 3 8.15c1.34-1.8 3.46-2.04 4.86-1.9 1.63.16 3 1.1 4.1 1.1 1 0 2.82-1.26 4.78-1.13 1.25.08 3.13.5 4.18 2.1-3.68 2.16-3.25 7.23.58 8.71Z"/></symbol>
+  <symbol id="win" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M2 2h9.4v9.4H2zm10.6 0H22v9.4h-9.4zM2 12.6h9.4V22H2zm10.6 0H22V22h-9.4z"/></symbol>
+  <symbol id="translate" viewBox="0 0 24 24"><path d="M2 5h12M8 2v3m3 0c-.5 5.5-4.6 10-9 12m3-9c1.4 3 3.2 4.7 5.5 6.2M12 21l5-12 5 12m-8-4h6"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M10 4c.9 6 2 7.2 8 8.5-6 1-7 2.6-8 8.5-.9-6-2.2-7.4-8-8.5C8 11.3 9 10 10 4Zm9-2v6m-3-3h6"/></symbol>
+  <symbol id="reply" viewBox="0 0 24 24"><path d="M10 4 2 11l8 7v-5c6 0 9 1 12 6-1-8-4-11-12-11Z"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6m18 0V3h-6M3 15v6h6m6 0h6v-6"/></symbol>
+  <symbol id="plane" viewBox="0 0 36 34">
+    <path d="M2 12 34 2 22 32l-7-12-13-8ZM15 20 34 2M15 20l-1 9 5-4"/>
+  </symbol>
+  <symbol id="seal" viewBox="0 0 160 110">
+    <g fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="53" cy="55" r="50"/><circle cx="53" cy="55" r="46"/>
+      <path id="round" stroke="none" d="M17 55a36 36 0 0 1 72 0"/>
+      <path d="M12 54h82M14 70h78"/>
+      <path d="M90 36c30-4 34 13 68 0m-68 8c30-4 34 13 68 0m-68 8c30-4 34 13 68 0m-68 8c30-4 34 13 68 0m-68 8c30-4 34 13 68 0"/>
+      <path d="m34 36 34-8-12 22-7-9-15-5 34-8-19 13-2 7 5-4"/>
+    </g>
+    <g fill="currentColor" font-family="Atkinson,sans-serif" font-weight="700" font-size="11" letter-spacing="2" text-anchor="middle">
+      <text><textPath href="#round" startOffset="50%">PARLEY</textPath></text>
+      <text x="54" y="66">AIR MAIL</text><text x="54" y="86" font-size="10">IT → EN</text>
+    </g>
+  </symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar wrap">
+  <a class="brand" href="#top"><svg class="wordmark" viewBox="0 0 44 42" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 41V15A14 14 0 0 1 18 1h7a16 16 0 0 1 0 32H14ZM14 23h11a6 6 0 0 0 0-12h-6a5 5 0 0 0-5 5Z"/><path fill="#e3441c" d="M4 41V23h10v10Z"/></svg>Parley</a>
+  <nav id="nav" aria-label="Navigation">
+    <a href="#demo">How it works</a>
+    <a href="#tour">Inside Parley</a>
+    <a href="#faq">FAQ</a>
+    <a class="compact" href="#download">Download</a>
+  </nav>
+  <div class="actions">
+    <a class="get" href="#download"><span>Download</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="headline">
+    <div class="art" aria-hidden="true"></div>
+    <div class="wrap scene">
+      <div class="intro">
+        <h1 id="headline"><span>Different language.</span> <em>Still you.<svg class="stroke" viewBox="0 0 340 30" aria-hidden="true"><path d="M4 23Q124 -3 332 10Q228 7 122 19"/></svg></em></h1>
+        <p>Read messages in your language. Reply in theirs. Parley translates both ways, right in your chat.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#demo"><svg class="icon" aria-hidden="true"><use href="#plane"/></svg><span>Try the demo</span></a>
+          <a class="learn" href="#download"><span>Get Parley</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="platforms"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg><svg class="icon" aria-hidden="true"><use href="#win"/></svg><span>Free for Mac and Windows</span></div>
+      </div>
+    </div>
+    <div class="delivery">
+      <button type="button" class="envelope" aria-label="Open me — Giulia’s invitation" aria-haspopup="dialog">
+        <span class="wax"></span>
+        <span class="open-me">Open me<svg viewBox="0 0 94 81" aria-hidden="true"><path d="M88 74C40 82 19 55 39 40C57 27 64 58 37 52C20 48 12 25 10 4m-7 15L10 4l11 12"/></svg></span>
+      </button>
+    </div>
+    <svg class="flight" aria-hidden="true" hidden>
+      <path/><use href="#plane" width="31" height="29" x="-15.5" y="-14.5"/>
+    </svg>
+  </section>
+  <dialog class="letter" aria-label="Giulia’s invitation">
+    <form method="dialog"><button type="submit" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
+    <svg class="mark" aria-hidden="true"><use href="#seal"/></svg>
+    <p class="from">From Giulia</p>
+    <p lang="it">Ti va un caffè domani?<br>Verso le tre?</p>
+    <p class="translated">Coffee tomorrow?<br>Around three?</p>
+    <a class="primary" href="#demo">Try a reply <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </dialog>
+  <section id="demo" class="wrap demonstration section" aria-labelledby="demo-title">
+    <div class="guide">
+      <h2 id="demo-title">One chat,<br><em>two languages.</em></h2>
+      <p>Giulia wants to meet for coffee. Pick a tone and try replying in Italian. This demo runs in your browser without AI.</p>
+      <div class="steps" role="group" aria-label="Demo">
+        <button type="button" data-step="0" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#translate"/></svg><span>Read the message</span></button>
+        <button type="button" data-step="1" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><span>Choose your tone</span></button>
+        <button type="button" data-step="2" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#reply"/></svg><span>Insert your reply</span></button>
+      </div>
+    </div>
+    <div class="conversation">
+      <div class="chat-head">From Giulia<svg class="mark" aria-hidden="true"><use href="#seal"/></svg></div>
+      <div class="chat-content" aria-live="polite" aria-atomic="true">
+        <p class="incoming" lang="it">Ti va un caffè domani? Verso le tre?</p>
+        <div id="read-msg">
+          <p class="translation"><svg class="icon" aria-hidden="true"><use href="#translate"/></svg><span>Coffee tomorrow? Around three?</span></p>
+          <p class="helper">In your chat, select a message and copy it twice. Parley shows the translation next to the original.</p>
+        </div>
+        <div id="tone-msg" hidden>
+          <div class="tones" role="group" aria-label="Tone">
+            <button type="button" data-tone="0" aria-pressed="true">Casual</button>
+            <button type="button" data-tone="1" aria-pressed="false">Warm</button>
+            <button type="button" data-tone="2" aria-pressed="false">Brief</button>
+          </div>
+          <p class="draft"></p>
+          <p class="result" lang="it"></p>
+        </div>
+        <div id="insert-msg" hidden>
+          <p class="helper">Your reply is in the message field. Take a last look. Only you can send it.</p>
+          <label for="example">Your draft</label>
+          <textarea id="example" lang="it" rows="2" maxlength="350" spellcheck="false"></textarea>
+        </div>
+      </div>
+      <div class="demo-controls">
+        <button type="button" id="back" class="back" hidden><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg><span>Back</span></button>
+        <button type="button" class="primary" id="next"><span>Reply</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section id="tour" class="tour section" aria-labelledby="tour-title">
+    <div class="wrap">
+      <h2 id="tour-title">Inside <em>Parley.</em></h2>
+      <div class="choices" role="group" aria-label="Views">
+        <button aria-pressed="true" data-view="0">Chat</button>
+        <button aria-pressed="false" data-view="1">Large view</button>
+        <button aria-pressed="false" data-view="2">Writing assistant</button>
+        <button aria-pressed="false" data-view="3">Windows</button>
+      </div>
+      <div class="tour-grid">
+        <button type="button" class="preview" aria-haspopup="dialog" aria-label="Enlarge preview">
+          <img loading="lazy" src="assets/images/reply.webp" alt="Parley on Mac showing an Italian reply">
+          <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+        </button>
+        <div id="view-copy" aria-live="polite">
+          <h3>Stay in the conversation.</h3>
+          <p>Keep the translation in sight as you write your reply. Parley remembers the language for a recognized chat.</p>
+          <p class="keytip"></p>
+          <small>App screenshot with sample data</small>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="faq" class="wrap section faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Common<br><em>questions.</em></h2>
+    <div>
+      <details>
+        <summary>How much does Parley cost?</summary>
+        <p>Parley is free. Connect your own API key or use a local model. Your provider may charge for requests.</p>
+      </details>
+      <details>
+        <summary>Where does my text go?</summary>
+        <p>Parley sends your text and any context you enable to the model you choose. With a local model, translation can stay on your computer. This website’s demo sends no text.</p>
+      </details>
+      <details>
+        <summary>How do I choose a language?</summary>
+        <p>Use the menu or type “See you tomorrow! :it:” in your draft. The command also works at the beginning or in the middle. Parley removes it before translating. Use :auto: to return to automatic selection.</p>
+      </details>
+      <details>
+        <summary>Do I need a browser extension?</summary>
+        <p>The Chrome and Edge extension is optional. Select your draft and press ⌥⌘T on Mac or Ctrl+Alt+T on Windows. Check the field afterwards. If insertion fails, you can paste the translation yourself.</p>
+      </details>
+      <details>
+        <summary>Why does my Mac show a warning?</summary>
+        <p>Parley uses a local signature and has no Apple notarization. If macOS blocks it, check that your download came from Parley’s GitHub releases. The <a href="quick-start.html#install">installation guide</a> walks you through opening a trusted copy.</p>
+      </details>
+      <details>
+        <summary>Can Parley send a message?</summary>
+        <p>No. Parley can insert your draft in a checked field or copy it. You always make the final decision to send.</p>
+      </details>
+    </div>
+  </section>
+  <section id="download" class="section closing" aria-labelledby="download-title">
+    <div class="wrap">
+      <svg class="route" viewBox="0 0 280 102" aria-hidden="true"><path d="M2 64C86 116 172 49 130 25S71 109 224 48" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6"/><use href="#plane" x="225" y="17" width="43" height="41" fill="none" stroke="currentColor" stroke-width="2" /></svg>
+      <h2 id="download-title">Parley for <em>Mac and Windows.</em></h2>
+      <p>Parley 1.0.0 is free. Try the sample chat offline or connect your own model to translate your messages.</p>
+      <div class="platform-downloads">
+        <div>
+          <a class="primary" href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg" aria-describedby="mac-requirements"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a>
+          <small id="mac-requirements">macOS 15+ · Apple silicon</small>
+        </div>
+        <div>
+          <a class="primary" href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleySetup.exe" aria-describedby="windows-requirements"><svg class="icon" aria-hidden="true"><use href="#win"/></svg>Download for Windows</a>
+          <small id="windows-requirements">Windows 10 (1803+) or 11</small>
+        </div>
+      </div>
+      <div class="download-links">
+        <a href="quick-start.html#install">Installation guide</a>
+        <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyWindows.zip">Portable Windows ZIP</a>
+        <a href="https://github.com/valerie-4659/parley-app/releases">Updates on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="quick-start.html">Quick start</a>
+  <a class="maker" href="https://github.com/valerie-4659"><img src="assets/images/valerie.webp" alt="" width="42" height="42">Made by Valerie</a>
+  <div><a href="https://valerie-4659.github.io/kelda/">Kelda</a><a href="https://valerie-4659.github.io/octarine/">Octarine</a><a href="#top" class="up" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</footer>
+<dialog class="zoom" aria-label="Parley">
+  <form method="dialog"><button type="submit" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button></form>
+  <img src="assets/images/reply.webp" alt="" loading="lazy">
+</dialog>
+</body>
+</html>

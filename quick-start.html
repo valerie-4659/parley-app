@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Getting started with Parley on Mac and Windows</title>
+  <link rel="canonical" href="https://valerie-4659.github.io/parley-app/quick-start.html">
+  <link rel="icon" href="assets/images/parley.svg">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{border-top:9px solid transparent;border-image:var(--stripes) 9}
+    article{margin:42px auto 80px;width:min(88%,740px);line-height:1.55;font-size:1.1rem}
+    article a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+    article h1{margin:54px 0 22px;font-size:clamp(3.3rem,8vw,5.4rem)}
+    article h2{margin:44px 0 16px;font-size:2.2rem}
+    article p,li{margin-block:10px}
+    article ol{padding-left:1.2em}
+    table{width:100%;text-align:left;border-collapse:collapse;font-size:clamp(.91rem,2.5vw,1.04rem)}
+    th,td{border-bottom:1px solid var(--edge);padding:10px 6px 10px 0}
+    td:nth-child(2),td:nth-child(3){white-space:normal}
+    @media(max-width:410px){table{table-layout:fixed}td{overflow-wrap:anywhere}}
+  </style>
+</head>
+<body>
+<article>
+  <a href="index.html">← Parley</a>
+  <h1>Your first <em>reply.</em></h1>
+  <p>Start with a coffee invitation in Italian. You can read it and write back without connecting a model or spending anything.</p>
+  <h2 id="install">Install Parley</h2>
+  <p><strong>Mac</strong> · On an Apple silicon Mac running macOS 15 or later, open <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg">ParleyMac.dmg</a>, drag Parley onto Applications, eject the disk image and open Parley from Applications. If you prefer the <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.zip">Mac ZIP</a>, extract it first. The app uses a local signature and has no Apple notarization. If macOS blocks it, first verify where your copy came from. Only for a trusted copy, go to System Settings → Privacy &amp; Security, look for Parley under Security and choose Open Anyway if offered. Leave system protections enabled.</p>
+  <p><strong>Windows</strong> · On Windows 10 (1803+) or 11, run <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleySetup.exe">ParleySetup.exe</a> to install for your account and open Parley from the Start menu. For a portable copy, extract <a href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyWindows.zip">ParleyWindows.zip</a> to a writable folder and run Parley.exe. If Windows warns about the publisher, verify the source before continuing. Keep Windows security features enabled.</p>
+  <p>Find the release notes and SHA-256 checksums on <a href="https://github.com/valerie-4659/parley-app/releases">GitHub</a>.</p>
+  <h2>Try it offline</h2>
+  <ol>
+    <li>In Settings, choose your native language and select <strong>Try without a key</strong>.</li>
+    <li>Read the invitation. Choose <strong>Reply</strong> to see a sample answer in your language.</li>
+    <li>Choose <strong>Translate</strong> to see the reply in Italian. If you chose Italian as your native language, the invitation and reply use English instead.</li>
+  </ol>
+  <h2>Translate your own text</h2>
+  <p>In Settings, choose a provider. Add its API key or connect a running local model in Ollama or LM Studio. Select a chat model, test it and save. A cloud test sends a sample to the provider and may cost money.</p>
+  <p>Type “See you tomorrow!” in Parley, choose Italian in the language menu and press <strong>Translate</strong>. You can also put <code>:it:</code> anywhere in your draft. Use <code>:auto:</code> to return to automatic language selection.</p>
+  <p>Cloud providers receive the text and any context you enable. To estimate spending, enter input and output prices per million tokens in the model settings. Session estimates depend on recorded responses and the rates you enter. Check your provider for actual charges.</p>
+  <h2>Check for updates</h2>
+  <p>Click the version in the sidebar and choose <strong>Check now</strong>. Parley checks automatically every two hours unless you turn that off. Downloads start only when you choose them. On Windows you can restart after downloading or install when you quit. On Mac, quit Parley and replace the app in Applications with the new copy from the release page.</p>
+  <h2>Work in another app</h2>
+  <p>On Mac, allow Parley under System Settings → Privacy &amp; Security → Accessibility for double copy and insertion. For region capture, grant screen recording access if prompted. You can still type and copy results inside Parley.</p>
+  <table>
+    <thead><tr><th>Action</th><th>Mac</th><th>Windows</th></tr></thead>
+    <tbody>
+      <tr><td>Read a selected message</td><td>Hold ⌘, tap C twice</td><td>Hold Ctrl, tap C twice</td></tr>
+      <tr><td>Edit a selected draft</td><td>⌥⌘R</td><td>Ctrl+Alt+R</td></tr>
+      <tr><td>Translate in place</td><td>⌥⌘T</td><td>Ctrl+Alt+T</td></tr>
+      <tr><td>Insert a finished reply</td><td>⌥⌘V</td><td>Ctrl+Alt+V</td></tr>
+      <tr><td>Capture a region</td><td>⌥⌘S</td><td>Ctrl+Alt+S</td></tr>
+    </tbody>
+  </table>
+  <p>Try a disposable draft in TextEdit or Notepad first. Double copy in an editable field can translate the selected draft directly. Parley never presses Send.</p>
+  <p><strong>Nothing happened?</strong> Check Settings → Shortcuts for conflicts, paused shortcuts and app exclusions. In a remote session, keep shortcuts paused on the host. If a field refuses insertion, copy the result and paste with ⌘V or Ctrl+V.</p>
+</article>
+</body>
+</html>
