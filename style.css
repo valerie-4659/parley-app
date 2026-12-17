@@ -112,6 +112,9 @@ h3{font-size:clamp(2rem,3.2vw,3.35rem)}
 .tones button{border:1px solid var(--edge);border-radius:4px;padding:7px 15px}
 .tones button[aria-pressed=true],.tones button:hover{background:var(--blue);color:white}
 .chat-content .result{color:var(--red);margin-top:4px}
+#check-reply{border-top:1px solid var(--edge);margin-top:16px}
+#check-reply summary{padding:10px 0;font-size:1.05rem;color:var(--blue)}
+#check-reply p{font:500 1.32rem/1.3 Newsreader,serif;color:var(--ink)}
 .chat-content label{display:block;color:var(--red);margin-top:18px}
 textarea{width:100%;background:#fffbee;border:1px solid #536a86;color:var(--ink);font:inherit;font-size:1.1rem;border-radius:5px;margin-top:7px;padding:12px;resize:vertical}
 .demo-controls{gap:10px;padding-top:12px;justify-content:space-between}
@@ -126,7 +129,8 @@ textarea{width:100%;background:#fffbee;border:1px solid #536a86;color:var(--ink)
 .tour em,.tour-grid .keytip{color:#ffbd87}
 .choices{justify-content:center;gap:12px 32px;flex-wrap:wrap;margin:26px auto 48px}
 .choices button{font-size:1.14rem;padding:9px 3px;border-bottom:2px solid transparent}
-.choices button[aria-pressed=true],.choices button:hover{border-color:#ffbd87;color:#ffbd87}
+.choices button[aria-pressed=true]{border-color:#ffbd87;color:#ffbd87}
+.choices button[aria-pressed=false]:hover{color:#ffdcbe}
 .tour :focus-visible{outline-color:#ffbd87}
 .tour-grid{grid-template-columns:1.7fr 1fr}
 .preview{position:relative;display:grid;place-items:center;width:100%;height:clamp(385px,38vw,548px);cursor:zoom-in}
@@ -258,7 +262,7 @@ footer div{gap:28px}
   .tour h2{text-align:left}
   .tour-grid p{max-width:35em}
   .preview{height:min(62vw,435px)}
-  .preview:has(img[src$="reply.webp"],img[src$="windows-read.png"]){height:min(100vw,480px)}
+  .preview:has(img[src$="notturno.webp"]){height:min(100vw,480px)}
   .section{padding-block:64px}
 }
 @media(max-width:560px){

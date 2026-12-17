@@ -19,8 +19,8 @@
   <link rel="icon" href="assets/images/parley.svg" type="image/svg+xml">
   <link rel="preload" href="assets/images/airmail.webp" as="image">
   <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="style.css?v=1.1.0">
+  <script defer src="site.js?v=1.1.0"></script>
 </head>
 <body id="top">
 <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -55,7 +55,7 @@
   <a class="brand" href="#top"><svg class="wordmark" viewBox="0 0 44 42" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 41V15A14 14 0 0 1 18 1h7a16 16 0 0 1 0 32H14ZM14 23h11a6 6 0 0 0 0-12h-6a5 5 0 0 0-5 5Z"/><path fill="#e3441c" d="M4 41V23h10v10Z"/></svg>Parley</a>
   <nav id="nav" aria-label="Navigation">
     <a href="#demo">How it works</a>
-    <a href="#tour">Inside Parley</a>
+    <a href="#tour">New in 1.1</a>
     <a href="quick-start.html">User guide</a>
     <a href="#faq">FAQ</a>
     <a class="compact" href="#download">Download</a>
@@ -103,7 +103,7 @@
   <section id="demo" class="wrap demonstration section" aria-labelledby="demo-title">
     <div class="guide">
       <h2 id="demo-title">One chat,<br><em>two languages.</em></h2>
-      <p>Giulia wants to meet for coffee. Pick a tone and try replying in Italian. This demo runs in your browser without AI.</p>
+      <p>Giulia wants to meet for coffee. Pick a tone, then check what your Italian reply means in English. Try it here with sample text, no AI needed.</p>
       <div class="steps" role="group" aria-label="Demo">
         <button type="button" data-step="0" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#translate"/></svg><span>Read the message</span></button>
         <button type="button" data-step="1" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><span>Choose your tone</span></button>
@@ -126,6 +126,10 @@
           </div>
           <p class="draft"></p>
           <p class="result" lang="it"></p>
+          <details id="check-reply">
+            <summary>Back translation</summary>
+            <p></p>
+          </details>
         </div>
         <div id="insert-msg" hidden>
           <p class="helper">Your reply is in the message field. Take a last look. Only you can send it.</p>
@@ -141,24 +145,24 @@
   </section>
   <section id="tour" class="tour section" aria-labelledby="tour-title">
     <div class="wrap">
-      <h2 id="tour-title">Inside <em>Parley.</em></h2>
+      <h2 id="tour-title">Inside <em>Parley 1.1.</em></h2>
       <div class="choices" role="group" aria-label="Views">
-        <button aria-pressed="true" data-view="0">Chat</button>
-        <button aria-pressed="false" data-view="1">Large view</button>
-        <button aria-pressed="false" data-view="2">Writing assistant</button>
-        <button aria-pressed="false" data-view="3">Windows</button>
+        <button aria-pressed="true" data-view="0">Paralleltext</button>
+        <button aria-pressed="false" data-view="1">Notturno</button>
+        <button aria-pressed="false" data-view="2">Back translation</button>
+        <button aria-pressed="false" data-view="3">Writing assistant</button>
       </div>
       <div class="tour-grid">
         <button type="button" class="preview" aria-haspopup="dialog" aria-label="Enlarge preview">
-          <img loading="lazy" src="assets/images/reply.webp" alt="Parley on Mac showing an Italian reply">
+          <img loading="lazy" src="assets/images/paralleltext.webp" alt="An invitation and reply in English on the left and Italian on the right in Paralleltext on Mac">
           <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
         </button>
         <div id="view-copy" aria-live="polite">
-          <h3>Stay in the conversation.</h3>
-          <p>Keep the translation in sight as you write your reply. Parley remembers the language for a recognized chat.</p>
+          <h3>Read across the page.</h3>
+          <p>Giulia’s invitation sits above your reply. Follow the conversation in English on the left, then glance right to see exactly what she’ll read in Italian.</p>
           <p class="keytip"></p>
           <small>App screenshot with sample data</small>
-          <a class="tour-guide" href="quick-start.html#shortcuts">Keyboard shortcuts <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="tour-guide" href="quick-start.html#large"><span>Explore both views</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
       </div>
     </div>
@@ -173,6 +177,10 @@
       <details>
         <summary>Where does my text go?</summary>
         <p>Parley sends your text and any context you enable to the model you choose. With a local model, translation can stay on your computer. This website’s demo sends no text.</p>
+      </details>
+      <details>
+        <summary>How does back translation work?</summary>
+        <p>Parley translates your reply back into your language using just the translated text. Compare it with your draft to catch a change in meaning. It’s an extra model request, so your provider may charge for it. <a href="quick-start.html#back-translation">Turn it on</a> in either view. It’s off by default.</p>
       </details>
       <details>
         <summary>How do I choose a language?</summary>
@@ -196,7 +204,7 @@
     <div class="wrap">
       <svg class="route" viewBox="0 0 280 102" aria-hidden="true"><path d="M2 64C86 116 172 49 130 25S71 109 224 48" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6"/><use href="#plane" x="225" y="17" width="43" height="41" fill="none" stroke="currentColor" stroke-width="2" /></svg>
       <h2 id="download-title">Parley for <em>Mac and Windows.</em></h2>
-      <p>Parley 1.0.0 is free. Try the sample chat offline or connect your own model to translate your messages.</p>
+      <p>Parley 1.1.0 is free. Try the sample chat offline or connect your own model to translate your messages.</p>
       <div class="platform-downloads">
         <div>
           <a class="primary" href="https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg" aria-describedby="mac-requirements mac-first-launch"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a>

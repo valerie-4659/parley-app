@@ -7,7 +7,7 @@
   <meta name="description" content="Follow a sample chat in screenshots, set up your model and translate a draft in place. Find keyboard shortcuts and text commands for Parley on Mac and Windows.">
   <link rel="canonical" href="https://valerie-4659.github.io/parley-app/quick-start.html">
   <link rel="icon" href="assets/images/parley.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=1.1.0">
   <link rel="stylesheet" href="guide.css">
   <script defer src="guide.js"></script>
 </head>
@@ -34,7 +34,8 @@
       <a href="#shortcuts">Keyboard shortcuts</a>
       <a href="#commands">Text commands</a>
       <a href="#writing">Writing assistant</a>
-      <a href="#large">Large view</a>
+      <a href="#large">Mini and large views</a>
+      <a href="#back-translation">Back translation</a>
       <a href="#help">Troubleshooting</a>
       <a href="#updates">Updates</a>
     </div>
@@ -172,12 +173,25 @@
 
     <section id="large">
       <h2>Make room for <em>longer text.</em></h2>
-      <p>Click the diagonal arrows at the top of Parley. The original and translation sit side by side. Turn on <b>Sync scrolling</b> to follow both texts together, or use the pin to keep the window on top.</p>
+      <p>Click the diagonal arrows at the top of Parley to switch from the compact <b>Notturno</b> view to <b>Paralleltext</b>. The original and translation sit side by side. Choose <b>Reply</b> to keep the message above your draft and its translation. Turn on <b>Sync scrolling</b> to follow both texts together, or use the pin to keep the window on top.</p>
       <figure>
         <a class="shot" href="assets/images/big-read.webp"><img loading="lazy" width="2240" height="1520" src="assets/images/big-read.webp" alt="A long Italian letter on the left with its English translation on the right in large view on Mac"></a>
-        <figcaption>Large view on Mac</figcaption>
+        <figcaption>Paralleltext in dark mode on Mac</figcaption>
       </figure>
       <p>Press <span class="keys"><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd></span> on Mac or <span class="keys"><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>B</kbd></span> on Windows to return to mini view. Your text stays in place.</p>
+      <p>Short messages appear in larger type. Longer texts use smaller type and scroll when needed. Use the <a href="#shortcuts">text size shortcuts</a> to adjust the size yourself. The sun or moon in the sidebar switches between light and dark in either view.</p>
+      <p>When you copy a new message twice, Parley clears your previous reply and its translation. Save any draft you want to keep first.</p>
+    </section>
+
+    <section id="back-translation">
+      <h2>Check the <em>meaning.</em></h2>
+      <p>Choose <b>Reply</b> and switch on <b>Back translation</b> below the reply. It’s off by default. Parley remembers your choice separately in mini and large view.</p>
+      <p>Pause while typing. Parley translates your draft, then translates the result back into your language. Compare that last line with what you wrote. If “tomorrow at three” comes back as “today at three”, edit your draft and pause again.</p>
+      <figure>
+        <a class="shot" href="assets/images/windows-review.png"><img loading="lazy" width="1120" height="760" src="assets/images/windows-review.png" alt="Back translation switched on below the English and Italian replies on Windows"></a>
+        <figcaption>Back translation in Paralleltext on Windows</figcaption>
+      </figure>
+      <p>The second request uses the translated reply alone. Your provider may charge for both requests. Turn the switch off to stop automatic checks. You can also <a href="./#demo">try a sample reply</a> without a model.</p>
     </section>
 
     <section id="help">

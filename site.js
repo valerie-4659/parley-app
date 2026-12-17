@@ -48,9 +48,9 @@ document.addEventListener('focusin', event => {
 
 // These examples are fixed. Nothing typed in the draft leaves the page.
 const replies = [
-  ['Sure, three works for me!', 'Certo, le tre mi vanno bene!'],
-  ['I’d love to! Three is perfect. See you tomorrow!', 'Volentieri! Le tre mi vanno benissimo. A domani!'],
-  ['Yes, see you at three!', 'Sì, a domani alle tre!']
+  ['Sure, three works for me!', 'Certo, le tre mi vanno bene!', 'Of course, three works for me!'],
+  ['I’d love to! Three is perfect. See you tomorrow!', 'Volentieri! Le tre mi vanno benissimo. A domani!', 'I’d be happy to! Three works perfectly for me. See you tomorrow!'],
+  ['Yes, see you at three!', 'Sì, a domani alle tre!', 'Yes, see you tomorrow at three!']
 ];
 let step = 0;
 let tone = 0;
@@ -58,7 +58,8 @@ let tone = 0;
 function chooseTone(index) {
   tone = index;
   select(toneButtons, index);
-  const [en, it] = replies[tone];
+  const [en, it, back] = replies[tone];
+  one('#check-reply p').textContent = back;
   one('.draft').textContent = en;
   one('.result').textContent = it;
   sample.value = it;
@@ -80,42 +81,48 @@ function showStep(index, moveFocus = false) {
 stepButtons.forEach((button, i) => button.onclick = () => showStep(i));
 toneButtons.forEach((button, i) => button.onclick = () => chooseTone(i));
 one('#next').onclick = event => {
-  if (step === 2) chooseTone(0);
+  if (step === 2) {
+    one('#check-reply').open = false;
+    chooseTone(0);
+  }
   showStep((step + 1) % 3, event.detail === 0);
 };
 one('#back').onclick = () => showStep(step - 1, true);
 
 const previews = [
-  ['reply.webp', 'Parley on Mac showing an Italian reply',
-    'Stay in the conversation.',
-    'Keep the translation in sight as you write your reply. Parley remembers the language for a recognized chat.',
-    'Hold ⌘ and press C twice to read.'],
-  ['big-read.webp', 'An Italian letter and its English translation side by side',
-    'Room for a longer thought.',
-    'Open the original and the translation side by side. Increase the text size or scroll both texts together to keep paragraphs aligned.',
-    'On Mac, press ⇧⌘B to switch views.'],
-  ['writer.webp', 'The writing assistant shortening an email in English',
-    'Find the right words.',
-    'Turn notes into an email, shorten a paragraph or compare three versions. Check the changes and translate the version you like.',
-    'Use :casual: for a more relaxed tone.'],
-  ['windows-read.png', 'Parley on Windows translating an Italian coffee invitation into English',
-    'An invitation in Italian.',
-    'Select a message to read it in English. Choose Reply to write back in Italian, keeping the invitation in sight.',
-    'On Windows, hold Ctrl and press C twice.']
+  ['paralleltext.webp', 'An invitation and reply in English on the left and Italian on the right in Paralleltext on Mac',
+    'Read across the page.',
+    'Giulia’s invitation sits above your reply. Follow the conversation in English on the left, then glance right to see exactly what she’ll read in Italian.',
+    'Switch views with ⇧⌘B on Mac or Ctrl+Shift+B on Windows.', 'large', 'Explore both views'],
+  ['notturno.webp', 'A compact Mac window showing the invitation, draft and Italian reply in dark mode',
+    'Keep your chat in sight.',
+    'Tuck Notturno beside your conversation. A short reply gets bigger type. As the message grows, the letters settle into a smaller size to fit more lines.',
+    'Choose light or dark in either view.', 'shortcuts', 'Keyboard shortcuts'],
+  ['windows-review.png', 'The Italian reply translated back into English beneath the two columns on Windows',
+    'Did the meaning travel?',
+    'Pause as you write. With back translation on, Parley translates your reply, then brings it back into your language. Read the two versions before you send.',
+    'Off by default. Each check uses an extra model request.', 'back-translation', 'How to turn it on'],
+  ['writer.webp', 'The writing assistant shortening an email in English on Mac',
+    'Make a long note shorter.',
+    'Shorten Giulia’s note about the gallery opening. Compare it with the original to make sure Friday’s meeting and the list of things to bring are still there.',
+    'Try three versions to compare different tones.', 'writing', 'Use the writing assistant']
 ];
 function showView(index) {
   select(views, index);
-  const [file, alt, title, body, tip] = previews[index];
+  const [file, alt, title, body, tip, section, link] = previews[index];
   if (photo.getAttribute('src') !== 'assets/images/' + file) {
     photo.onload = () => turnPage(photo);
     photo.src = 'assets/images/' + file;
     turnPage(one('#view-copy'));
   }
   photo.alt = alt;
-  one('#view-copy small').textContent = file === 'windows-read.png' ? 'Windows screenshot with sample data' : 'Mac screenshot with sample data';
+  one('#view-copy small').textContent = file.startsWith('windows-') ? 'Windows screenshot with sample data' : 'Mac screenshot with sample data';
   one('#view-copy h3').textContent = title;
   one('#view-copy p').textContent = body;
   one('.keytip').textContent = tip;
+  const guide = one('.tour-guide');
+  guide.href = 'quick-start.html#' + section;
+  guide.querySelector('span').textContent = link;
 }
 views.forEach((button, i) => button.onclick = () => showView(i));
 one('.preview').onclick = () => {
