@@ -12,4 +12,10 @@ Translate a message, write back in your own language and review the reply before
 
 Open Settings and choose **Try without a key** for a sample conversation. For your own text, connect a local model or use your own provider account. Your provider may charge for requests. Text you translate and any context you enable go to your chosen provider.
 
+## Update Parley
+
+Click the version in the sidebar and choose **Check now**. When an update is available, choose **Download**. On Mac, choose **Install and restart**. On Windows, choose **Restart now** or install later by choosing **Quit** from the tray menu.
+
+If you have the original Mac release 1.0.0 or 1.1.0, [download the latest disk image](https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg) once. Quit Parley and replace it in Applications. [Read the update guide](https://valerie-4659.github.io/parley-app/quick-start.html#updates) for details.
+
 When reporting an issue, include the platform, version and steps to reproduce it. Leave out API keys, private messages and identifying screenshots.
