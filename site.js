@@ -90,17 +90,17 @@ one('#next').onclick = event => {
 one('#back').onclick = () => showStep(step - 1, true);
 
 const previews = [
-  ['paralleltext.webp', 'An invitation and reply in English on the left and Italian on the right in Paralleltext on Mac',
-    'Read across the page.',
-    'Giulia’s invitation sits above your reply. Follow the conversation in English on the left, then glance right to see exactly what she’ll read in Italian.',
+  ['paralleltext.webp', 'An invitation in English above an English draft and its Italian translation on Mac',
+    'Keep the question in view.',
+    'Scroll through Giulia’s message in English while your draft stays put. Write on the left and see what she’ll read in Italian on the right.',
     'Switch views with ⇧⌘B on Mac or Ctrl+Shift+B on Windows.', 'large', 'Explore both views'],
   ['notturno.webp', 'A compact Mac window showing the invitation, draft and Italian reply in dark mode',
     'Keep your chat in sight.',
-    'Tuck Notturno beside your conversation. A short reply gets bigger type. As the message grows, the letters settle into a smaller size to fit more lines.',
-    'Choose light or dark in either view.', 'shortcuts', 'Keyboard shortcuts'],
+    'Keep Parley beside your chat. The message, your draft and its translation share one text size. They shrink together as you write, down to the minimum you choose.',
+    'Set your text size range in Settings, or choose the same number twice for a fixed size.', 'large', 'Adjust the text size'],
   ['windows-review.png', 'The Italian reply translated back into English beneath the two columns on Windows',
     'Did the meaning travel?',
-    'Pause as you write. With back translation on, Parley translates your reply, then brings it back into your language. Read the two versions before you send.',
+    'Tick Back translation beside Italian. Pause as you write and Parley brings the reply back into English. Check that “tomorrow at three” still means tomorrow at three.',
     'Off by default. Each check uses an extra model request.', 'back-translation', 'How to turn it on'],
   ['writer.webp', 'The writing assistant shortening an email in English on Mac',
     'Make a long note shorter.',
