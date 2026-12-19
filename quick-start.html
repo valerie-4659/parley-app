@@ -7,7 +7,7 @@
   <meta name="description" content="Follow a sample chat in screenshots, set up your model and translate a draft in place. Find keyboard shortcuts and text commands for Parley on Mac and Windows.">
   <link rel="canonical" href="https://valerie-4659.github.io/parley-app/quick-start.html">
   <link rel="icon" href="assets/images/parley.svg">
-  <link rel="stylesheet" href="style.css?v=1.1.2">
+  <link rel="stylesheet" href="style.css?v=1.1.3">
   <link rel="stylesheet" href="guide.css">
   <script defer src="guide.js"></script>
 </head>
@@ -112,7 +112,8 @@
     <section id="shortcuts">
       <h2>Keyboard <em>shortcuts.</em></h2>
       <p>Keep Parley running. For double copy, hold <kbd>⌘</kbd> on Mac or <kbd>Ctrl</kbd> on Windows and tap <kbd>C</kbd> twice quickly. On Mac, ⌘ means Command, ⌥ means Option and ⇧ means Shift.</p>
-      <p><b>Where you select matters.</b> Select a received message to read it in a bubble. If you select your own draft in an editable field, double copy can replace it with the translation. Use the edit shortcut to review it first.</p>
+      <p><b>Double copy to read.</b> Even inside an editor, the selected text stays untouched. Use the direct shortcut to translate a draft in place. A new selection starts a fresh translation, even when settings are open.</p>
+      <p>Need a previous message? Click the clock in the sidebar to reopen or copy any of your last 30 translations. By default, this history clears when you quit. Reopening a translation leaves the original editor disconnected.</p>
       <table>
         <caption>In another app</caption>
         <thead><tr><th scope="col">Action</th><th scope="col">Mac</th><th scope="col">Windows</th></tr></thead>
@@ -173,25 +174,26 @@
 
     <section id="large">
       <h2>Make room for <em>longer text.</em></h2>
-      <p>Click the diagonal arrows at the top of Parley to switch from the compact <b>Notturno</b> view to <b>Paralleltext</b>. The original and translation sit side by side. Choose <b>Reply</b> to keep the message above your draft and its translation. Turn on <b>Sync scrolling</b> to follow both texts together, or use the pin to keep the window on top.</p>
+      <p>Click the diagonal arrows at the top of Parley to switch from the compact <b>Notturno</b> view to <b>Paralleltext</b>. The original and translation sit side by side. Turn on <b>Sync scrolling</b> to follow both texts together, or use the pin to keep the window on top.</p>
+      <p>Choose <b>Reply</b> to see just the translated message across the top. Scroll over the message to read more without moving your draft. On Windows you can also scroll over the message heading. The back arrow lets you check the original while keeping your draft.</p>
       <figure>
         <a class="shot" href="assets/images/big-read.webp"><img loading="lazy" width="2240" height="1520" src="assets/images/big-read.webp" alt="A long Italian letter on the left with its English translation on the right in large view on Mac"></a>
         <figcaption>Paralleltext in dark mode on Mac</figcaption>
       </figure>
       <p>Press <span class="keys"><kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd></span> on Mac or <span class="keys"><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>B</kbd></span> on Windows to return to mini view. Your text stays in place.</p>
-      <p>Short messages appear in larger type. Longer texts use smaller type and scroll when needed. Use the <a href="#shortcuts">text size shortcuts</a> to adjust the size yourself. The sun or moon in the sidebar switches between light and dark in either view.</p>
+      <p>Your message, reply and translation share one text size. They shrink together as you type and scroll when they reach the minimum. Open <b>Settings</b>, choose <b>Writing style, Mac &amp; updates</b> or <b>Writing style, Windows &amp; updates</b>, then set <b>Conversation text size</b>. The default range is 14 to 29. For a fixed size, set both values to the same number. You can also use the <a href="#shortcuts">text size shortcuts</a>. The sun or moon in the sidebar switches between light and dark in either view.</p>
       <p>Copy a message twice to start a fresh reply. Parley clears the previous draft, translation and back translation, even in the same chat. To keep working on the same draft, go back and choose <b>Reply</b> again.</p>
     </section>
 
     <section id="back-translation">
       <h2>Check the <em>meaning.</em></h2>
-      <p>Choose <b>Reply</b> and switch on <b>Back translation</b> below the reply. It’s off by default. Parley remembers your choice separately in mini and large view.</p>
+      <p>Choose <b>Reply</b> and check <b>Back translation</b> next to the language above your translated reply. It’s off by default. Parley remembers your choice separately in mini and large view.</p>
       <p>Pause while typing. Parley translates your draft, then translates the result back into your language. Compare that last line with what you wrote. If “tomorrow at three” comes back as “today at three”, edit your draft and pause again.</p>
       <figure>
-        <a class="shot" href="assets/images/windows-review.png"><img loading="lazy" width="1120" height="760" src="assets/images/windows-review.png" alt="Back translation switched on below the English and Italian replies on Windows"></a>
+        <a class="shot" href="assets/images/windows-review.png"><img loading="lazy" width="1120" height="760" src="assets/images/windows-review.png" alt="Back translation checked beside Italian, with the English result below the replies on Windows"></a>
         <figcaption>Back translation in Paralleltext on Windows</figcaption>
       </figure>
-      <p>The second request uses the translated reply alone. Your provider may charge for both requests. Turn the switch off to stop automatic checks. You can also <a href="./#demo">try a sample reply</a> without a model.</p>
+      <p>The second request uses the translated reply alone. Your provider may charge for both requests. Uncheck the box to stop automatic checks. You can also <a href="./#demo">try a sample reply</a> without a model.</p>
     </section>
 
     <section id="help">
