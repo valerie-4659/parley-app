@@ -16,6 +16,6 @@ Open Settings and choose **Try without a key** for a sample conversation. For yo
 
 Click the version in the sidebar and choose **Check now**. When an update is available, choose **Download**. On Mac, choose **Install and restart**. On Windows, choose **Restart now** or install later by choosing **Quit** from the tray menu.
 
-If you have the original Mac release 1.0.0 or 1.1.0, [download the latest disk image](https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg) once. Quit Parley and replace it in Applications. [Read the update guide](https://valerie-4659.github.io/parley-app/quick-start.html#updates) for details.
+**Mac versions through 1.1.3 require one manual update.** Parley’s app identifier changed in 1.1.4. [Download the latest disk image](https://github.com/valerie-4659/parley-app/releases/latest/download/ParleyMac.dmg). Quit Parley and replace it in Applications. Re-enable Accessibility for Parley if needed. [Read the update guide](https://valerie-4659.github.io/parley-app/quick-start.html#updates) for details.
 
 When reporting an issue, include the platform, version and steps to reproduce it. Leave out API keys, private messages and identifying screenshots.
