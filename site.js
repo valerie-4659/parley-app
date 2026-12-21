@@ -97,7 +97,7 @@ const previews = [
   ['notturno.webp', 'A compact Mac window showing the invitation, draft and Italian reply in dark mode',
     'Keep your chat in sight.',
     'Keep Parley beside your chat. The message, your draft and its translation share one text size. They shrink together as you write, down to the minimum you choose.',
-    'Set your text size range in Settings, or choose the same number twice for a fixed size.', 'large', 'Adjust the text size'],
+    'Choose Serif or Sans serif in Settings and set your text size range.', 'large', 'Choose a typeface and size'],
   ['windows-review.png', 'The Italian reply translated back into English beneath the two columns on Windows',
     'Did the meaning travel?',
     'Tick Back translation beside Italian. Pause as you write and Parley brings the reply back into English. Check that “tomorrow at three” still means tomorrow at three.',
